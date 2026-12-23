@@ -1,0 +1,50 @@
+{"sections":[
+{"skill":"listening","title":{"ar":"الاستماع","en":"Listening"},"items":[
+{"q":{"ar":"اسمع وبعدين جاوب: الراجل عايز إيه؟","en":"Listen and answer: what does the man want?"},"audio":"Good morning. I would like a table for two at seven, please.","options":["A table for two","A taxi","A room"],"answer":0},
+{"q":{"ar":"اسمع: الرحمة بتبدأ الساعة كام؟","en":"Listen: what time does the flight start boarding?"},"audio":"Your flight to Cairo starts boarding at half past six at gate twelve.","options":["Six thirty","Seven","Twelve"],"answer":0},
+{"q":{"ar":"اسمع: الراجل بيشتكي من إيه؟","en":"Listen: what is the man complaining about?"},"audio":"The room was clean, but the air conditioning did not work all night, and nobody answered the phone.","options":["The air conditioning and the phone","The price","The food"],"answer":0},
+{"q":{"ar":"اسمع: إيه نصيحة المتحدثة؟","en":"Listen: what is the speaker's advice?"},"audio":"If you want to improve your speaking, record yourself once a week and listen to it. It feels strange at first, but it works.","options":["Record yourself weekly","Read more books","Change your teacher"],"answer":0},
+{"q":{"ar":"اسمع: المشروع اتأجل ليه؟","en":"Listen: why was the project delayed?"},"audio":"We had planned to finish in March, but the client changed the requirements twice, so the timeline moved to May.","options":["The client changed requirements","The team was small","The budget was cut"],"answer":0},
+{"q":{"ar":"اسمع: إيه رأي المتحدث في الدراسة الأونلاين؟","en":"Listen: what does the speaker think about online study?"},"audio":"Online study is convenient, although it requires more discipline than a classroom. In my experience, the people who finish are the ones with a fixed daily routine.","options":["It needs discipline and routine","It is always easier","It does not work"],"answer":0}]},
+{"skill":"grammar","title":{"ar":"القواعد","en":"Grammar"},"items":[
+{"q":{"ar":"She ___ a nurse.","en":"She ___ a nurse."},"options":["is","are","am"],"answer":0},
+{"q":{"ar":"I ___ coffee every morning.","en":"I ___ coffee every morning."},"options":["drink","drinks","drinking"],"answer":0},
+{"q":{"ar":"They ___ to the market yesterday.","en":"They ___ to the market yesterday."},"options":["went","go","gone"],"answer":0},
+{"q":{"ar":"He is ___ than his brother.","en":"He is ___ than his brother."},"options":["taller","tallest","tall"],"answer":0},
+{"q":{"ar":"I have lived here ___ 2020.","en":"I have lived here ___ 2020."},"options":["since","for","from"],"answer":0},
+{"q":{"ar":"If it rains, we ___ at home.","en":"If it rains, we ___ at home."},"options":["will stay","would stay","stayed"],"answer":0},
+{"q":{"ar":"The report ___ sent yesterday.","en":"The report ___ sent yesterday."},"options":["was","is","has"],"answer":0},
+{"q":{"ar":"She said she ___ tired.","en":"She said she ___ tired."},"options":["was","is","will be"],"answer":0},
+{"q":{"ar":"I enjoy ___ in the morning.","en":"I enjoy ___ in the morning."},"options":["walking","to walk","walk"],"answer":0},
+{"q":{"ar":"If I ___ you, I would wait.","en":"If I ___ you, I would wait."},"options":["were","am","will be"],"answer":0},
+{"q":{"ar":"Hardly ___ the meeting started when the power went off.","en":"Hardly ___ the meeting started when the power went off."},"options":["had","has","did"],"answer":0},
+{"q":{"ar":"The plan is ambitious, ___ realistic.","en":"The plan is ambitious, ___ realistic."},"options":["albeit","although","however"],"answer":0}]},
+{"skill":"vocabulary","title":{"ar":"الكلمات","en":"Vocabulary"},"items":[
+{"q":{"ar":"كلمة breakfast معناها؟","en":"What does breakfast mean?"},"options":["فطار","غدا","عشا"],"answer":0},
+{"q":{"ar":"كلمة expensive معناها؟","en":"What does expensive mean?"},"options":["غالي","رخيص","قديم"],"answer":0},
+{"q":{"ar":"كلمة appointment معناها؟","en":"What does appointment mean?"},"options":["ميعاد","إيصال","دوا"],"answer":0},
+{"q":{"ar":"كلمة deadline معناها؟","en":"What does deadline mean?"},"options":["آخر ميعاد للتسليم","وردية","خبرة"],"answer":0},
+{"q":{"ar":"كلمة reliable معناها؟","en":"What does reliable mean?"},"options":["بيتعتمد عليه","عنيد","حساس"],"answer":0},
+{"q":{"ar":"كلمة compensation معناها؟","en":"What does compensation mean?"},"options":["تعويض","تأخير","إيصال"],"answer":0},
+{"q":{"ar":"كلمة stigma معناها؟","en":"What does stigma mean?"},"options":["وصمة","دعم","تقييم"],"answer":0},
+{"q":{"ar":"كلمة correlation معناها؟","en":"What does correlation mean?"},"options":["ارتباط","سببية","عينة"],"answer":0},
+{"q":{"ar":"كلمة concession معناها؟","en":"What does concession mean?"},"options":["تنازل","شرط","بديل"],"answer":0},
+{"q":{"ar":"كلمة insinuate معناها؟","en":"What does insinuate mean?"},"options":["يلمح بسلبية","يعلن","ينفي"],"answer":0},
+{"q":{"ar":"كلمة pervasive معناها؟","en":"What does pervasive mean?"},"options":["منتشر","نادر","مؤقت"],"answer":0},
+{"q":{"ar":"كلمة disingenuous معناها؟","en":"What does disingenuous mean?"},"options":["غير صادق في ادعاء البراءة","صريح","متزن"],"answer":0}]},
+{"skill":"reading","title":{"ar":"القراءة","en":"Reading"},"text_en":"Many people believe that learning a language depends on talent. Research suggests something different: the strongest predictor of progress is regular practice, not talent. A learner who studies twenty minutes every day usually improves more than one who studies three hours once a week. However, practice alone is not enough. Feedback matters. Without correction, a learner may repeat the same mistake for years. This is why recording yourself, or working with a teacher, speeds up progress considerably.","text_ar":"ناس كتير بتفتكر إن تعلم اللغة بيعتمد على الموهبة. البحث بيشير لحاجة تانية: أقوى مؤشر على التقدم هو الممارسة المنتظمة، مش الموهبة. اللي بيدرس عشرين دقيقة كل يوم عادةً بيتحسن أكتر من اللي بيدرس تلات ساعات في الأسبوع. بس الممارسة لوحدها مش كفاية. التصحيح مهم. من غير تصحيح، المتعلم ممكن يعيد نفس الغلط سنين. عشان كده التسجيل لنفسك أو الشغل مع مدرس بيسرّع التقدم بشكل واضح.",
+"items":[
+{"q":{"ar":"أقوى مؤشر على التقدم إيه؟","en":"What is the strongest predictor of progress?"},"options":["Regular practice","Talent","Age"],"answer":0},
+{"q":{"ar":"الممارسة لوحدها كفاية؟","en":"Is practice alone enough?"},"options":["No, feedback matters","Yes","Only for children"],"answer":0},
+{"q":{"ar":"ليه التصحيح مهم؟","en":"Why does correction matter?"},"options":["Otherwise mistakes repeat for years","It makes study longer","It is required by law"],"answer":0},
+{"q":{"ar":"حسب النص، إيه اللي بيسرّع التقدم؟","en":"According to the text, what speeds up progress?"},"options":["Recording yourself or working with a teacher","Studying once a week","Reading only"],"answer":0},
+{"q":{"ar":"إيه الفكرة الأساسية للنص؟","en":"What is the main idea?"},"options":["Consistent practice with feedback beats talent","Talent is everything","Long sessions are best"],"answer":0},
+{"q":{"ar":"كلمة considerably في النص معناها؟","en":"What does considerably mean here?"},"options":["بشكل واضح","ببطء","أحياناً"],"answer":0},
+{"q":{"ar":"النص بيعارض إيه؟","en":"What does the text argue against?"},"options":["The idea that talent decides everything","Daily practice","Feedback"],"answer":0},
+{"q":{"ar":"مثال التلات ساعات في الأسبوع بيثبت إيه؟","en":"What does the three-hour example show?"},"options":["Long infrequent sessions are weaker","Weekly study is illegal","Talent matters"],"answer":0}]}
+],
+"writing":{"task_ar":"اكتب فقرة قصيرة (٥–٦ جمل) عن تعلمك للإنجليزي: إمتى بدأت، إيه اللي بتعمله، وإيه أصعب حاجة عندك.","en":"Write a short paragraph (5-6 sentences) about your English learning.","min_words":50,"checklist":["٥ جمل على الأقل","في جملة عن الصعوبة","في جملة عن خطتك"],"keywords":["because","difficult","practice"]},
+"speaking":[
+{"q":{"ar":"قدم نفسك في ٣ جمل: اسمك، شغلك، وهدفك في الإنجليزي.","en":"Introduce yourself in three sentences: name, work, English goal."},"options":["My name is Hussein. I work as a clinical psychologist and a sales agent. My goal is to speak English confidently with clients and in courses."],"answer":0},
+{"q":{"ar":"اتكلم دقيقة عن يومك: بتصحى إمتى، بتعمل إيه، وإيه أحسن جزء في يومك.","en":"Speak for a minute about your day: when you wake up, what you do, and the best part of your day."},"options":["I wake up at seven and start work at nine. I usually study English in the evening. The best part of my day is the quiet hour after dinner, when I read."],"answer":0}
+]}

@@ -1,0 +1,27 @@
+{
+  "name": "مدرّس الإنجليزي — الأستاذ سليم",
+  "short_name": "مدرّس الإنجليزي",
+  "description": "كورس إنجليزي من A2 لـ C2 مع الأستاذ سليم: دروس، تمارين، مراجعة واختبارات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F1E5",
+  "theme_color": "#1E5B54",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1E5B54">
+<title>مدرّس الإنجليزي</title>
+<link rel="stylesheet" href="app.css">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مدرّس الإنجليزي">
+</head>
+<body>
+<header id="bar">
+  <button id="back" class="iconbtn" aria-label="رجوع" hidden>&#8250;</button>
+  <div id="title">مدرّس الإنجليزي</div>
+  <button id="lang" class="langbtn" aria-label="language">EN</button>
+</header>
+<main id="view" aria-live="polite">
+  <noscript>
+    <div class="card" style="margin:16px">
+      <p><strong>لازم تشغّل الجافاسكريبت في المتصفح.</strong></p>
+      <p class="small">التطبيق كله بيشتغل بالجافاسكريبت، ومن غيره مفيش حاجة هتظهر. من إعدادات المتصفح اسمح بالجافاسكريبت للموقع ده، وبعدين اعمل تحديث للصفحة.</p>
+    </div>
+  </noscript>
+  <div id="boot" class="card" style="margin:16px">
+    <p>بنحمّل التطبيق…</p>
+    <p class="small">لو الشاشة دي قعدت أكتر من عشر ثواني من غير ما تتغير، يبقى الصفحة مش بتحمّل صح: اعمل تحديث، أو افتح اللينك من شبكة تانية.</p>
+  </div>
+</main>
+<footer id="foot"></footer>
+<script>
+setTimeout(function () {
+  var v = document.getElementById('view');
+  if (!v) return;
+  var t = (v.innerText || '').trim();
+  var boot = document.getElementById('boot');
+  if (boot || t === '' || t.indexOf('بنحمّل التطبيق') === 0) {
+    v.innerHTML = '<div class="card" style="margin:16px"><p><strong>الصفحة مش بتحمّل صح.</strong></p><p class="small">المحتوى مظهرش. اعمل تحديث للصفحة، ولو فضلت كده افتح اللينك من شبكة تانية أو من متصفح تاني.</p></div>';
+  }
+}, 12000);
+</script>
+<script src="app.js"></script>
+</body>
+</html>
