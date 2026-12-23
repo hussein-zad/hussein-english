@@ -1,4 +1,4 @@
-var CACHE = 'mudarris-en-v3';
+var CACHE = 'mudarris-en-v4';
 var CORE = ['./', 'index.html', 'app.css', 'app.js', 'content/index.json', 'content/stages.json', 'content/psych.json', 'content/placement.json', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE).catch(function () {}); }).then(function () { return self.skipWaiting(); }));

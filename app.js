@@ -128,12 +128,12 @@ function addMistake(m) { m.ts = Date.now(); S.p.mistakes.push(m); if (S.p.mistak
 
 /* ---------- teacher voice ---------- */
 var T = {
-  name: function () { return t('الأستاذ سليم', 'Mr. Saleem'); },
-  short: function () { return t('أ. سليم', 'Mr. Saleem'); },
+  name: function () { return t('الأستاذ يوسف', 'Mr. Youssef'); },
+  short: function () { return t('أ. يوسف', 'Mr. Youssef'); },
   role: function () { return t('مدرّس إنجليزي — A2 إلى C2', 'English teacher — A2 to C2'); },
   hello: function (n) {
     return n >= 2 ? t('أهلاً يا حسين. ' + n + ' يوم ورا بعض، شغل ثابت. نبدأ؟', 'Welcome back. ' + n + ' days in a row — steady work. Shall we start?')
-                  : t('أهلاً يا حسين. أنا الأستاذ سليم. خد وقتك، وإحنا بنتعلم خطوة خطوة.', 'Hello. I am Mr. Saleem. Take your time — we learn step by step.');
+                  : t('أهلاً يا حسين. أنا الأستاذ يوسف. خد وقتك، وإحنا بنتعلم خطوة خطوة.', 'Hello. I am Mr. Youssef. Take your time — we learn step by step.');
   },
   praise: function (pct) {
     if (pct >= 90) return t('ممتاز. إجاباتك دقيقة، وده معناه إنك فهمت القاعدة مش حافظها.', 'Excellent. Your answers are precise, which means you understood the rule.');
@@ -323,7 +323,7 @@ function render() {
 function teacherCard() {
   var c = el('div', { class: 'card gold' });
   var r = el('div', { class: 'row' },
-    el('div', { class: 'avatar', text: t('أ.س', 'MS') }),
+    el('div', { class: 'avatar', text: t('أ.ي', 'MY') }),
     el('div', { class: 'grow' }, el('div', { style: 'font-weight:700;color:var(--teal)', text: T.name() }),
       el('div', { class: 'small', text: T.role() })),
     streak() > 0 ? el('span', { class: 'pill', text: '🔥 ' + streak() + t(' يوم', 'd') }) : null);
